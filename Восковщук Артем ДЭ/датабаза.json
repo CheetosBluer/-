@@ -1,0 +1,328 @@
+NOTICE:  {
+    "prices": [
+        {
+            "price": 595.00,
+            "price_id": 1,
+            "nomenclature_code": "ФР-00000027"
+        },
+        {
+            "price": 95.00,
+            "price_id": 2,
+            "nomenclature_code": "ФР-00000013"
+        },
+        {
+            "price": 140.00,
+            "price_id": 3,
+            "nomenclature_code": "ФР-00000016"
+        },
+        {
+            "price": 245.00,
+            "price_id": 4,
+            "nomenclature_code": "ФР-00000026"
+        },
+        {
+            "price": 450.00,
+            "price_id": 5,
+            "nomenclature_code": "ФР-00000052"
+        },
+        {
+            "price": 1400.00,
+            "price_id": 6,
+            "nomenclature_code": "ФР-00000053"
+        },
+        {
+            "price": 3250.00,
+            "price_id": 7,
+            "nomenclature_code": "ФР-00000009"
+        },
+        {
+            "price": 950.00,
+            "price_id": 8,
+            "nomenclature_code": "ФР-00000494"
+        }
+    ],
+    "spec_items": [
+        {
+            "qty": 1.0000,
+            "spec_id": 1,
+            "norm_qty": 1.0000,
+            "spec_item_id": 1,
+            "component_code": "ФР-00000009"
+        },
+        {
+            "qty": 2.0000,
+            "spec_id": 1,
+            "norm_qty": 2.0000,
+            "spec_item_id": 2,
+            "component_code": "ФР-00000013"
+        },
+        {
+            "qty": 4.0000,
+            "spec_id": 1,
+            "norm_qty": 4.0000,
+            "spec_item_id": 3,
+            "component_code": "ФР-00000016"
+        },
+        {
+            "qty": 0.0120,
+            "spec_id": 1,
+            "norm_qty": 0.0120,
+            "spec_item_id": 4,
+            "component_code": "ФР-00000027"
+        },
+        {
+            "qty": 4.0000,
+            "spec_id": 1,
+            "norm_qty": 4.0000,
+            "spec_item_id": 5,
+            "component_code": "ФР-00000026"
+        },
+        {
+            "qty": 1.0000,
+            "spec_id": 1,
+            "norm_qty": 0.7500,
+            "spec_item_id": 6,
+            "component_code": "ФР-00000053"
+        },
+        {
+            "qty": 1.0000,
+            "spec_id": 1,
+            "norm_qty": 1.5000,
+            "spec_item_id": 7,
+            "component_code": "ФР-00000052"
+        },
+        {
+            "qty": 1.0000,
+            "spec_id": 1,
+            "norm_qty": 0.5000,
+            "spec_item_id": 8,
+            "component_code": "ФР-00000494"
+        }
+    ],
+    "prod_orders": [
+        {
+            "qty": 2.000,
+            "executor": "Администратор",
+            "department": "Основное подразделение",
+            "total_cost": 11448.12,
+            "launch_date": "2026-04-23",
+            "product_code": "НФ-00000006",
+            "prod_order_id": 1,
+            "customer_order_id": 1
+        }
+    ],
+    "nomenclature": [
+        {
+            "code": "НФ-00000006",
+            "name": "Стол кухонный \"Самобранка\" (произв.)",
+            "unit": "шт",
+            "item_type": "Продукция"
+        },
+        {
+            "code": "ФР-00000034",
+            "name": "Стол кухонный \"Самобранка\" (товар)",
+            "unit": "шт",
+            "item_type": "Продукция"
+        },
+        {
+            "code": "ФР-00000009",
+            "name": "Столешница круглая",
+            "unit": "шт",
+            "item_type": "Материал"
+        },
+        {
+            "code": "ФР-00000013",
+            "name": "Мебельная деталь 500х800",
+            "unit": "шт",
+            "item_type": "Материал"
+        },
+        {
+            "code": "ФР-00000016",
+            "name": "Мебельная деталь 600х800",
+            "unit": "шт",
+            "item_type": "Материал"
+        },
+        {
+            "code": "ФР-00000027",
+            "name": "Евровинт 6,5х5",
+            "unit": "тыс. шт",
+            "item_type": "Материал"
+        },
+        {
+            "code": "ФР-00000026",
+            "name": "Опора",
+            "unit": "шт",
+            "item_type": "Материал"
+        },
+        {
+            "code": "ФР-00000053",
+            "name": "Сборка модулей",
+            "unit": "ч",
+            "item_type": "Операция"
+        },
+        {
+            "code": "ФР-00000052",
+            "name": "Распил ДСП, МДФ и листового материала",
+            "unit": "ч",
+            "item_type": "Операция"
+        },
+        {
+            "code": "ФР-00000494",
+            "name": "Упаковка",
+            "unit": "шт",
+            "item_type": "Операция"
+        }
+    ],
+    "counterparties": [
+        {
+            "id": "000000001",
+            "inn": null,
+            "name": "ООО \"Поставка\"",
+            "type": "Поставщик",
+            "phone": "+79198634592",
+            "address": "г.Пятигорск"
+        },
+        {
+            "id": "000000002",
+            "inn": "26320045123",
+            "name": "ООО \"Кинотеатр Квант\"",
+            "type": "Покупатель",
+            "phone": "+79884581555",
+            "address": "г. Железноводск, ул. Мира, 123"
+        },
+        {
+            "id": "000000008",
+            "inn": "26320045111",
+            "name": "ООО \"Новый JDTO\"",
+            "type": "Покупатель",
+            "phone": "+79884581555",
+            "address": "г. Железноводсу"
+        },
+        {
+            "id": "000000003",
+            "inn": "4140784214",
+            "name": "ООО \"Ромашка\"",
+            "type": "Поставщик",
+            "phone": "+79882584546",
+            "address": "г. Омск, ул. Строителей, 294"
+        },
+        {
+            "id": "000000009",
+            "inn": "5874045632",
+            "name": "ООО \"Ипподром\"",
+            "type": "Поставщик",
+            "phone": "+79627486389",
+            "address": "г. Уфа, ул. Набережная,  37"
+        },
+        {
+            "id": "000000010",
+            "inn": "2629011278",
+            "name": "ООО \"Ассоль\"",
+            "type": "Покупатель",
+            "phone": "+79184572398",
+            "address": "г. Калуга, ул. Пушкина, 94"
+        },
+        {
+            "id": "000000011",
+            "inn": null,
+            "name": "ИП Томилин Александр Сергеевич",
+            "type": "Покупатель",
+            "phone": null,
+            "address": null
+        }
+    ],
+    "specifications": [
+        {
+            "spec_id": 1,
+            "manufacturer": "ООО ТД \"Вершина\"",
+            "product_code": "НФ-00000006"
+        }
+    ],
+    "customer_orders": [
+        {
+            "executor": "ООО ТД \"Вершина\"",
+            "order_id": 1,
+            "order_date": "2026-04-22",
+            "customer_id": "000000011",
+            "total_amount": 26828.00
+        }
+    ],
+    "prod_order_costs": [
+        {
+            "qty": 0.0240,
+            "amount": 10.37,
+            "cost_id": 1,
+            "cost_type": "Материал",
+            "prod_order_id": 1,
+            "component_code": "ФР-00000027"
+        },
+        {
+            "qty": 4.0000,
+            "amount": 150.00,
+            "cost_id": 2,
+            "cost_type": "Материал",
+            "prod_order_id": 1,
+            "component_code": "ФР-00000013"
+        },
+        {
+            "qty": 8.0000,
+            "amount": 137.00,
+            "cost_id": 3,
+            "cost_type": "Материал",
+            "prod_order_id": 1,
+            "component_code": "ФР-00000016"
+        },
+        {
+            "qty": 8.0000,
+            "amount": 1165.75,
+            "cost_id": 4,
+            "cost_type": "Материал",
+            "prod_order_id": 1,
+            "component_code": "ФР-00000026"
+        },
+        {
+            "qty": 2.0000,
+            "amount": 2485.00,
+            "cost_id": 5,
+            "cost_type": "Материал",
+            "prod_order_id": 1,
+            "component_code": "ФР-00000009"
+        },
+        {
+            "qty": 2.0000,
+            "amount": 900.00,
+            "cost_id": 6,
+            "cost_type": "Операция",
+            "prod_order_id": 1,
+            "component_code": "ФР-00000052"
+        },
+        {
+            "qty": 2.0000,
+            "amount": 2800.00,
+            "cost_id": 7,
+            "cost_type": "Операция",
+            "prod_order_id": 1,
+            "component_code": "ФР-00000053"
+        },
+        {
+            "qty": 2.0000,
+            "amount": 3800.00,
+            "cost_id": 8,
+            "cost_type": "Операция",
+            "prod_order_id": 1,
+            "component_code": "ФР-00000494"
+        }
+    ],
+    "customer_order_items": [
+        {
+            "qty": 2.000,
+            "price": 14120.00,
+            "amount": 26828.00,
+            "item_id": 1,
+            "discount": 1412.00,
+            "order_id": 1,
+            "nomenclature_code": "ФР-00000034"
+        }
+    ]
+}
+DO
